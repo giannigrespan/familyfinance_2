@@ -1,0 +1,133 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a warm, organic, and trustworthy family finance app that breaks the sterile fintech mold.",
+    "archetype": "Organic & Earthy (Archetype 1)",
+    "vibe": "The Family Ledger - Grounded, Matte, Physical"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Plus Jakarta Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "600",
+      "body": "400",
+      "bold": "700"
+    },
+    "sizes": {
+      "h1": "text-4xl md:text-5xl tracking-tight",
+      "h2": "text-3xl md:text-4xl tracking-tight",
+      "h3": "text-2xl md:text-3xl tracking-tight",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-normal"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');"
+    ]
+  },
+  "colors": {
+    "light": {
+      "background": "#F5F5F0",
+      "foreground": "#1F2421",
+      "primary": "#1A4D2E",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#E8E8E3",
+      "secondary_foreground": "#1F2421",
+      "accent": "#E07A5F",
+      "accent_foreground": "#FFFFFF",
+      "muted": "#E8E8E3",
+      "muted_foreground": "#5C6B63",
+      "card": "#FFFFFF",
+      "card_foreground": "#1F2421",
+      "border": "#D1D1CD",
+      "input": "#E8E8E3",
+      "ring": "#1A4D2E"
+    },
+    "dark": {
+      "background": "#0F1210",
+      "foreground": "#F5F5F0",
+      "primary": "#2D6A4F",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#1F2421",
+      "secondary_foreground": "#F5F5F0",
+      "accent": "#E07A5F",
+      "accent_foreground": "#FFFFFF",
+      "muted": "#1F2421",
+      "muted_foreground": "#8B9D93",
+      "card": "#161A17",
+      "card_foreground": "#F5F5F0",
+      "border": "#2A332E",
+      "input": "#1F2421",
+      "ring": "#2D6A4F"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "element_gap": "gap-4"
+    },
+    "grid": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+      "marketing": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 md:gap-12"
+    },
+    "radius": {
+      "default": "rounded-xl",
+      "card": "rounded-2xl",
+      "button": "rounded-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-12 px-8 rounded-full font-medium transition-transform active:scale-95 shadow-lg shadow-primary/20",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-12 px-8 rounded-full font-medium transition-transform active:scale-95",
+      "ghost": "hover:bg-muted hover:text-foreground h-12 px-6 rounded-full font-medium transition-colors"
+    },
+    "cards": {
+      "base": "bg-card text-card-foreground rounded-2xl border border-border/50 shadow-sm p-6 transition-all hover:shadow-md",
+      "interactive": "cursor-pointer hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
+    },
+    "inputs": {
+      "base": "h-12 rounded-xl border-border bg-input/50 px-4 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "texture": "bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 pointer-events-none fixed inset-0 z-50 mix-blend-overlay",
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "glow": "shadow-[0_0_20px_rgba(26,77,46,0.3)]"
+    },
+    "glass": "bg-white/70 dark:bg-black/60 backdrop-blur-xl border border-white/20"
+  },
+  "images": {
+    "family_hero": {
+      "url": "https://images.pexels.com/photos/6073635/pexels-photo-6073635.jpeg",
+      "alt": "Happy Italian family at dinner",
+      "category": "hero"
+    },
+    "shopping": {
+      "url": "https://images.pexels.com/photos/31330105/pexels-photo-31330105.jpeg",
+      "alt": "Grocery shopping fresh market",
+      "category": "feature"
+    },
+    "travel": {
+      "url": "https://images.pexels.com/photos/7368263/pexels-photo-7368263.jpeg",
+      "alt": "Family vacation travel",
+      "category": "feature"
+    }
+  },
+  "universal_guidelines": [
+    "Do not use generic 'SaaS Blue' or gradients. Stick to the Earthy/Organic palette.",
+    "Use 'Outfit' for all headings and 'Plus Jakarta Sans' for body text.",
+    "Ensure all interactive elements have a 'data-testid' attribute.",
+    "Use 'sonner' for toast notifications.",
+    "Mobile-first design: Ensure touch targets are at least 44px.",
+    "Use 'lucide-react' for icons.",
+    "Avoid 'Inter' font for headings.",
+    "Use 'Bento' grids for dashboard layouts.",
+    "Add subtle noise texture to the background for a 'paper' feel."
+  ],
+  "instructions_to_main_agent": "You are building a mobile-first family finance app. Use the provided colors and fonts to create a warm, trustworthy environment. The 'Dashboard' should use a Bento grid layout. The 'Add Expense' flow should be simple and focused, using large inputs and clear typography. Use the provided images for the landing page and empty states. Ensure the app is responsive and works well on mobile devices. Use 'framer-motion' for smooth transitions between pages and states."
+}
